@@ -21,7 +21,7 @@ const startApp = async () => {
 
         await connectDB()
         await connectRedis()
-        
+
         app.listen(PORT, () => {
             console.log(`🚀 Gateway Server securely running on port ${PORT}`)
         })
